@@ -2,9 +2,9 @@ body {
   background-color: #1e1e2f;
   color: white;
   font-family: Arial, sans-serif;
-  margin: 0;
   padding: 20px;
-  text-align: center;
+
+
 }
 
 .my-work {
@@ -21,6 +21,12 @@ body {
   margin: 20px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
+}
+
+.home {
+max-width: 460px;
+margin: 0 auto;
+  padding: 20px;
 }
 
 a {
